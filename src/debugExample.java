@@ -4,5 +4,6 @@ public class debugExample{
         int y = 110;
         int sum = x + y;
         System.out.println("sum " + sum );
+        System.out.println("sum " + sum );
     }
 }
